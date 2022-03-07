@@ -1,5 +1,6 @@
 Welcome to the Project-069 wiki!
 ## 10 MW Toss Small Hydro Electric Project in Kullu District of Himachal Pradesh (UCR ID#069)
+![](http://saiengineeringfoundation.com/wp-content/uploads/2018/10/SHYANG-HEP-3MW-IN-KINNAUR.jpg)
 _________________
 UCR LINK: https://www.ucarbonregistry.io/CouRegistry/details?id=%2F1XbWLQpalkJlfiyiGwYrQ%3D%3D
 _____________________________________________________________
